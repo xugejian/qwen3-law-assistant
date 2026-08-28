@@ -1,3 +1,5 @@
+
+
 # qwen3-law-assistant
 - **项目地址**: [qwen3-law-assistant](https://github.com/xugejian/qwen3-law-assistant)
 
@@ -47,6 +49,7 @@ torch==2.8.0+cu129        # pytorch
 swanlab                   # 训练监控
 modelscope==1.30.0        # 模型下载
 transformers==4.55.2      # 模型加载
+peft                      # LoRA 微调
 datasets==2.21.0          # 数据处理
 accelerate                # 训练加速
 pandas                    # 数据处理
@@ -139,7 +142,6 @@ python train_law_lora_0_6B.py
 - 模型基于训练数据，可能存在知识局限性
 - 建议结合最新法律书籍使用
 - 定期更新模型以保持准确性
-
 
 
 
